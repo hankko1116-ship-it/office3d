@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17 10:58",
+  "generatedAt": "2026-12-17 11:05",
   "note": "token 數含快取讀取；7 天＝產生時間往前 7×24 小時；今天＝台北時間 0 點起",
   "gpt": null,
   "claude": {
     "label": "Claude",
     "source": "Claude Code 本機紀錄",
-    "asOf": "2026-12-17 10:57",
+    "asOf": "2026-12-17 11:02",
     "limits": null,
-    "tokensToday": 27479017,
-    "tokens7d": 106313720,
-    "output7d": 588961,
-    "calls7d": 615
+    "tokensToday": 29235463,
+    "tokens7d": 108070166,
+    "output7d": 601608,
+    "calls7d": 625
   },
   "grok": {
     "label": "Grok",

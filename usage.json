@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 14:39",
+  "generatedAt": "2026-12-22 14:50",
   "note": "token 數含快取讀取；7 天＝產生時間往前 7×24 小時；今天＝台北時間 0 點起",
   "gpt": null,
   "claude": {
@@ -8,9 +8,9 @@
     "asOf": "2026-12-22 12:57",
     "limits": null,
     "tokensToday": 26831488,
-    "tokens7d": 168491257,
-    "output7d": 641803,
-    "calls7d": 905
+    "tokens7d": 167693878,
+    "output7d": 638038,
+    "calls7d": 902
   },
   "grok": {
     "label": "Grok",
